@@ -23,15 +23,15 @@
   "packageManager": "pnpm@10.33.3",
   "devDependencies": {
     "@eslint/js": "^10.0.1",
-    "@types/node": "^26.6.6",
-    "ajv": "^8.20.0",
+    "@types/node": "^26.6.12",
+    "ajv": "^8.21.0",
     "ajv-formats": "^3.0.1",
-    "eslint": "^10.13.0",
-    "globals": "^17.13.0",
-    "nx": "^24.0.2",
-    "prettier": "^3.9.10",
+    "eslint": "^10.17.0",
+    "globals": "^17.15.1",
+    "nx": "^24.2.1",
+    "prettier": "^3.10.3",
     "typescript": "^6.0.3",
-    "typescript-eslint": "^8.72.1",
-    "vitest": "^5.0.5"
+    "typescript-eslint": "^8.79.0",
+    "vitest": "^5.1.2"
   }
 }
